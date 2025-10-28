@@ -1,0 +1,32 @@
+PersonalGoalManager/
+│
+├── src/                        # Código fonte do projeto
+│   ├── components/             # Componentes reutilizáveis (se for um projeto frontend)
+│   ├── pages/                  # Páginas do aplicativo (se for um projeto frontend)
+│   ├── services/               # Serviços para chamadas de API ou lógica de negócios
+│   ├── models/                 # Modelos de dados (se necessário)
+│   ├── utils/                  # Funções utilitárias
+│   ├── hooks/                  # Hooks personalizados (se for um projeto React)
+│   ├── context/                # Contextos para gerenciamento de estado (se for um projeto React)
+│   └── App.js                  # Componente principal do aplicativo
+│
+├── public/                     # Arquivos públicos (se for um projeto frontend)
+│   ├── index.html              # Arquivo HTML principal
+│   └── assets/                 # Imagens, fontes e outros ativos
+│
+├── tests/                      # Testes do projeto
+│   ├── unit/                   # Testes unitários
+│   ├── integration/            # Testes de integração
+│   └── e2e/                    # Testes end-to-end
+│
+├── config/                     # Arquivos de configuração
+│   ├── database.js             # Configuração do banco de dados
+│   ├── server.js               # Configuração do servidor (se aplicável)
+│   └── environment.js          # Variáveis de ambiente
+│
+├── scripts/                    # Scripts auxiliares (ex: scripts de build, deploy)
+│
+├── .gitignore                  # Arquivo para ignorar arquivos no Git
+├── package.json                # Dependências e scripts do projeto
+├── README.md                   # Documentação do projeto
+└── LICENSE                     # Licença do projeto
